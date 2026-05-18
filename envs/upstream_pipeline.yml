@@ -1,0 +1,15 @@
+name: rnaseq
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - multiqc
+  - samtools
+  - subread
+  - fastp
+  - sra-tools
+  - python=3.10
+  - fastqc
+  - star
+prefix: /home/tulpari/miniforge3/envs/rnaseq
